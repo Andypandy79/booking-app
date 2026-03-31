@@ -22,7 +22,7 @@ const AddRoomPage = () => {
   }, [state]);
     return ( 
     <>
-    <Heading title='Add a Room' />
+    <Heading title='Add Apartment' />
       <div className='bg-white shadow-lg rounded-lg p-6 w-full'>
         <form action={formAction}>
           <div className='mb-4'>
@@ -30,14 +30,14 @@ const AddRoomPage = () => {
               htmlFor='name'
               className='block text-gray-700 font-bold mb-2'
             >
-              Room Name
+              Apartment Name
             </label>
             <input
               type='text'
               id='name'
               name='name'
               className='border rounded w-full py-2 px-3'
-              placeholder='Enter a name (Large Conference Room)'
+              placeholder='Enter apartment name'
               required
             />
           </div>
@@ -53,7 +53,7 @@ const AddRoomPage = () => {
               id='description'
               name='description'
               className='border rounded w-full h-24 py-2 px-3'
-              placeholder='Enter a description for the room'
+              placeholder='Enter a description for the apartment'
               required
             ></textarea>
           </div>
@@ -63,14 +63,14 @@ const AddRoomPage = () => {
               htmlFor='sqft'
               className='block text-gray-700 font-bold mb-2'
             >
-              Square Feet
+              Square Meters
             </label>
             <input
               type='number'
               id='sqft'
               name='sqft'
               className='border rounded w-full py-2 px-3'
-              placeholder='Enter room size in ft'
+              placeholder='Enter apartment size in meters'
               required
             />
           </div>
@@ -87,7 +87,7 @@ const AddRoomPage = () => {
               id='capacity'
               name='capacity'
               className='border rounded w-full py-2 px-3'
-              placeholder='Number of people the room can hold'
+              placeholder='Number of people the apartment can hold'
               required
             />
           </div>
@@ -97,14 +97,14 @@ const AddRoomPage = () => {
               htmlFor='price_per_hour'
               className='block text-gray-700 font-bold mb-2'
             >
-              Price Per Hour
+              Price Per Night
             </label>
             <input
               type='number'
               id='price_per_hour'
               name='price_per_hour'
               className='border rounded w-full py-2 px-3'
-              placeholder='Enter price per hour'
+              placeholder='Enter price per night'
               required
             />
           </div>

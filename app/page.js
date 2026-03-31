@@ -7,11 +7,11 @@ export default async function Home() {
 
   return (
     <>
-      <Heading title='Available Rooms' />
+      <Heading title='Available Apartments' />
       {rooms.length > 0 ? (
         rooms.map((room) => <RoomCard room={room} key={room.$id} />)
       ) : (
-        <p>No rooms available at the moment</p>
+        <p>No apartments available at the moment</p>
       )}
     </>
   );

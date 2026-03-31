@@ -48,7 +48,7 @@ const RoomPage = async ({ params }) => {
               <li>
                 <span className='font-semibold text-gray-800'>Size:</span>{' '}
                 {room.sqft}
-                sq ft
+                m<sup>2</sup>
               </li>
               <li>
                 <span className='font-semibold text-gray-800'>
@@ -57,8 +57,8 @@ const RoomPage = async ({ params }) => {
                 {room.availability}
               </li>
               <li>
-                <span className='font-semibold text-gray-800'>Price:</span>$
-                {room.price_per_hour}/hour
+                <span className='font-semibold text-gray-800'>Price:</span>€
+                {room.price_per_hour}/night
               </li>
               <li>
                 <span className='font-semibold text-gray-800'>Address:</span>{' '}

@@ -30,8 +30,8 @@ const RoomCard = ({ room }) => {
             {room.availability}
           </p>
           <p className='text-sm text-gray-600'>
-            <span className='font-semibold text-gray-800'> Price:</span>$
-            {room.price_per_hour}/hour
+            <span className='font-semibold text-gray-800'> Price:</span>€
+            {room.price_per_hour}/night
           </p>
         </div>
       </div>
@@ -40,7 +40,7 @@ const RoomCard = ({ room }) => {
           href={`/rooms/${room.$id}`}
           className='bg-blue-500 text-white px-4 py-2 rounded mb-2 sm:mb-0 w-full sm:w-auto text-center hover:bg-blue-700'
         >
-          View Room
+          View Apartment
         </Link>
       </div>
     </div>

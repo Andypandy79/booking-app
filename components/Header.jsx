@@ -32,7 +32,7 @@ const Header = () => {
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center">
             <Link href="/">
-              <Image className="h-12 w-12" src={logo} alt="Bookit" />
+              <Image className="h-12 w-12" src={logo} alt="Bookingapp" />
             </Link>
             <div className="hidden md:block">
               <div className="ml-10 flex items-baseline space-x-4">
@@ -40,7 +40,7 @@ const Header = () => {
                   href="/"
                   className="rounded-md px-3 py-2 text-sm font-medium text-gray-800 hover:bg-gray-700 hover:text-white"
                 >
-                  Rooms
+                  Apartments
                 </Link>
                 {/* <!-- Logged In Only --> */}
                 {isAuthenticated && (
@@ -55,7 +55,7 @@ const Header = () => {
                   href="/rooms/add"
                   className="rounded-md px-3 py-2 text-sm font-medium text-gray-800 hover:bg-gray-700 hover:text-white"
                 >
-                  Add Room
+                  Add Apartment
                 </Link></>
                 )}
                 
@@ -85,7 +85,7 @@ const Header = () => {
 {isAuthenticated && (
   <>
   <Link href="/rooms/my">
-                <FaBuilding className='inline mr-1' /> My Rooms
+                <FaBuilding className='inline mr-1' /> My Apartments
               </Link>
               <button onClick={handleLogout}
                 className="mx-3 text-gray-800 hover:text-gray-600 cursor-pointer"
@@ -107,7 +107,7 @@ const Header = () => {
             href="/"
             className="block rounded-md px-3 py-2 text-base font-medium text-gray-800 hover:bg-gray-700 hover:text-white"
           >
-            Rooms
+            Apartments
           </Link>
           {/* <!-- Logged In Only --> */}
           {isAuthenticated && (
@@ -122,7 +122,7 @@ const Header = () => {
             href="/rooms/add"
             className="block rounded-md px-3 py-2 text-base font-medium text-gray-800 hover:bg-gray-700 hover:text-white"
           >
-            Add Room
+            Add Apartment
           </Link>
             </>
           )}
