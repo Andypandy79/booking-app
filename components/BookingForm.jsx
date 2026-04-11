@@ -1,27 +1,28 @@
-// 'use client';
-// import { useRouter } from 'next/navigation';
-// import { useEffect } from 'react';
-// import { useFormState } from 'react-dom';
-// import { toast } from 'react-toastify';
-// import bookRoom from '@/app/actions/bookRoom';
+'use client';
+import { useRouter } from 'next/navigation';
+import { useEffect } from 'react';
+import { useActionState } from 'react';
+import { toast } from "sonner";
+import bookRoom from '@/actions/bookRoom';
 
 const BookingForm = ({ room }) => {
-//   const [state, formAction] = useFormState(bookRoom, {});
+  const [state, formAction] = useActionState(bookRoom, {});
 
-//   const router = useRouter();
+  const router = useRouter();
 
-//   useEffect(() => {
-//     if (state.error) toast.error(state.error);
-//     if (state.success) {
-//       toast.success('Room has been booked!');
-//       router.push('/bookings');
-//     }
-//   }, [state]);
+ 
+  useEffect(() => {
+    if (state.error) toast.error(state.error);
+    if (state.success) {
+      toast.success('Apartment has been booked!');
+      router.push('/bookings');
+    }
+  }, [state]);
 
   return (
     <div className='mt-6'>
-      <h2 className='text-xl font-bold'>Book this Room</h2>
-      <form className='mt-4'>
+      <h2 className='text-xl font-bold'>Book this Apartment</h2>
+      <form action={formAction} className='mt-4'>
         <input type='hidden' name='room_id' value={room.$id} />
         <div className='grid grid-cols-1 sm:grid-cols-2 gap-6'>
           <div>
@@ -91,7 +92,7 @@ const BookingForm = ({ room }) => {
             type='submit'
             className='w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-black hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-800'
           >
-            Book Room
+            Book Apartment
           </button>
         </div>
       </form>

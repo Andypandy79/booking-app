@@ -10,7 +10,7 @@ const RoomPage = async ({ params }) => {
   const room = await getSingleRoom(id);
 
   if (!room) {
-    return <Heading title='Room Not Found' />;
+    return <Heading title='Apartment Not Found' />;
   }
 
   const bucketId = process.env.NEXT_PUBLIC_APPWRITE_ROOMS_STORAGE_BUCKET;
@@ -19,7 +19,7 @@ const RoomPage = async ({ params }) => {
   const imageUrl = `https://fra.cloud.appwrite.io/v1/storage/buckets/${bucketId}/files/${room.image}/view?project=${projectId}`;
 
   const imageSrc = room.image ? imageUrl : '/images/no-image.jpg';
-
+const parseRoom = JSON.parse(JSON.stringify(room));
   return (
     <>
       <Heading title={room.name} />
@@ -29,7 +29,7 @@ const RoomPage = async ({ params }) => {
           className='flex items-center text-gray-600 hover:text-gray-800 mb-4'
         >
           <FaChevronLeft className='inline mr-1' />
-          <span className='ml-2'>Back to Rooms</span>
+          <span className='ml-2'>Back to Apartments</span>
         </Link>
 
         <div className='flex flex-col sm:flex-row sm:space-x-6'>
@@ -68,7 +68,7 @@ const RoomPage = async ({ params }) => {
           </div>
         </div>
 
-        <BookingForm room={room} />
+        <BookingForm room={parseRoom} />
       </div>
     </>
   );
